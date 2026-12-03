@@ -89,8 +89,11 @@ ZIP · PDF · **OCR** · AirDrop · image conversion · Quick Look — one click
 ### 📊 GitHub stats
 
 <p>
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kvakaa&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0B1030&title_color=BFE9FF&icon_color=8A5CF6" alt="GitHub stats">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kvakaa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1030&title_color=BFE9FF" alt="Top languages">
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kvakaa&theme=tokyonight" alt="GitHub stats">
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kvakaa&theme=tokyonight" alt="Top languages">
+</p>
+<p>
+<img src="https://streak-stats.demolab.com?user=kvakaa&theme=tokyonight&hide_border=true&background=0B1030" alt="GitHub streak">
 </p>
 
 <div align="center">
